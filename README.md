@@ -1,5 +1,4 @@
 ## Hi there 👋
-![Profile views](https://komarev.com)
 
 
 <!--
