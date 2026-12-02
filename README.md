@@ -1,4 +1,6 @@
 ## Hi there 👋
+![Profile views](https://komarev.com)
+
 
 <!--
 **yannaingtun8/yannaingtun8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
